@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/19103caf-8565-46b1-84bf-195eeca63668
 
 00:00 Поиск и поступление · 00:13 Расписание · 00:27 Личный кабинет · 00:40 Тёмная тема · 00:56 На телефоне
 
-[Скачать MP4](videos/moi-ggntu.mp4?raw=true) · 1:04 · Дизайн и разработка — [Makhkets](https://github.com/Makhkets)
+[Скачать MP4](https://raw.githubusercontent.com/Makhkets/hackathon-demos/main/videos/moi-ggntu.mp4) · 1:04 · Дизайн и разработка — [Makhkets](https://github.com/Makhkets)
 
 ## ZAL
 
@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/a701ad34-27dd-4914-9372-b66ac1f50021
 
 00:00 Афиша · 00:09 Выбор места · 00:15 3D-зал · 00:30 Сравнение · 00:44 Покупка · 01:00 На телефоне
 
-[Скачать MP4](videos/zal.mp4?raw=true) · 1:08 · Фронтенд — [Makhkets](https://github.com/Makhkets) · [Исходный код](https://github.com/Makhkets/zal)
+[Скачать MP4](https://raw.githubusercontent.com/Makhkets/hackathon-demos/main/videos/zal.mp4) · 1:08 · Фронтенд — [Makhkets](https://github.com/Makhkets) · [Исходный код](https://github.com/Makhkets/zal)
 
 ## Ритм
 
@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/4ec18619-8717-4e20-8c63-b05f07f2708b
 
 00:00 Анкета · 00:17 Программа · 00:27 Карта курса · 00:39 Наставник · 00:51 Редактор · 01:09 На телефоне
 
-[Скачать MP4](videos/ritm.mp4?raw=true) · 1:18 · Редизайн интерфейса — [Makhkets](https://github.com/Makhkets)
+[Скачать MP4](https://raw.githubusercontent.com/Makhkets/hackathon-demos/main/videos/ritm.mp4) · 1:18 · Редизайн интерфейса — [Makhkets](https://github.com/Makhkets)
 
 ---
 
